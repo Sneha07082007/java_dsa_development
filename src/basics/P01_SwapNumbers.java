@@ -1,6 +1,6 @@
 package basics;
 import java.util.Scanner ;
-import java.sql.SQLOutput;
+import java.sql.SQLOutput  ;
 
 public class P01_SwapNumbers {
     public static void main( String[] args){
