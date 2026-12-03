@@ -1,3 +1,5 @@
+package loop_and_condional;
+
 import java.util.Scanner;
 
 public class P02_AreaCalculator {
