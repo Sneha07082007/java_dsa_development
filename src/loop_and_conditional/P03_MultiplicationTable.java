@@ -1,4 +1,4 @@
-package loop_and_condional;
+package loop_and_conditional;
 import  java.util.Scanner;
 public class P03_MultiplicationTable {
     public static void main(String[] args){

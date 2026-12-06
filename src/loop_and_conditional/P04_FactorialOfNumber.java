@@ -1,4 +1,4 @@
-package loop_and_condional;
+package loop_and_conditional;
 import java.math.BigInteger;
 import java.util.Scanner ;
 public class P04_FactorialOfNumber {
