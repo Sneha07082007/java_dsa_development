@@ -1,6 +1,21 @@
 package loop_and_conditional;
 
 import java.util.Scanner;
+/*
+ * Problem: Find the HCF (GCD) and LCM of two given integers.
+ *
+ * Logic / Approach:
+ * - Agar dono numbers 0 hon, toh HCF aur LCM undefined hota hai.
+ * - Math.abs() se negative numbers ko positive banayenge (HCF/LCM hamesha positive hota hai).
+ * - Agar dono numbers barabar hon, toh HCF aur LCM wahi number hota hai.
+ * - Agar ek number 0 ho (aur doosra non-zero), toh HCF = non-zero number aur LCM = 0 hota hai.
+ * - Baaki cases mein 1 se min(a, b) tak loop chalakar sabse bada common factor (HCF)
+ *   nikalenge aur LCM = (a * b) / HCF formula lagayenge.
+ *
+ * Complexity:
+ * - Time Complexity: O(min(num1, num2))
+ * - Space Complexity: O(1)
+ */
 
 public class P08_FindLCM_HCF {
     public static void main(String[] args){

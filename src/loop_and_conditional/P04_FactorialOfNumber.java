@@ -1,6 +1,20 @@
 package loop_and_conditional;
 import java.math.BigInteger;
 import java.util.Scanner ;
+/*
+ * Problem: Find the factorial of a given non-negative integer.
+ *
+ * Logic / Approach:
+ * - hasNextInt() se verify karenge ki input valid integer ho.
+ * - Negative numbers (num < 0) ke liye factorial defined nahi hota.
+ * - Integer overflow se bachne ke liye BigInteger.ONE se shuru karke
+ *   num se 1 tak loop chalayenge aur product = product.multiply(...) karenge.
+ * - 0! ke case mein loop 0 baar chalega aur result 1 rahega.
+ *
+ * Complexity:
+ * - Time Complexity: O(N)
+ * - Space Complexity: O(1) (auxiliary space)
+ */
 public class P04_FactorialOfNumber {
     public static void main(String[] args){
         Scanner in = new Scanner(System.in);
