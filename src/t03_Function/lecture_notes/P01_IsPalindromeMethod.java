@@ -1,4 +1,4 @@
-package Function;
+package t03_Function.lecture_notes;
 
 import java.util.Scanner;
 /*
