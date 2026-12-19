@@ -1,4 +1,4 @@
-package Function;
+package t03_Function.lecture_notes;
 
 import java.util.Scanner;
 /*
@@ -15,7 +15,7 @@ import java.util.Scanner;
  * - Space Complexity: O(1)
  */
 
-public class P02_MaxMinThreeNumber {
+public class P02_MaxMinThreeNumberMethod {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
         System.out.println("Enter the three number: ");
