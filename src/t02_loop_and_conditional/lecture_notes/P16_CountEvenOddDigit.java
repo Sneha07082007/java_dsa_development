@@ -1,4 +1,4 @@
-package loop_and_conditional;
+package t02_loop_and_conditional.lecture_notes;
 import java.util.Scanner;
 /*
  * Problem: Count the number of even and odd digits in a given integer.
